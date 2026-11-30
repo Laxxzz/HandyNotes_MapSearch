@@ -1,4 +1,4 @@
-## Interface: 16001, 120105
+## Interface: 16001, 120105, 120107
 ## Title: HandyNotes: MapSearch
 ## Notes: Search bar on the world map: find HandyNotes pins, flight points and dungeon entrances, nearest first.
 ## Notes-deDE: Suchleiste auf der Weltkarte: findet HandyNotes-Markierungen, Flugpunkte und Instanzeingänge, die nächsten zuerst.
